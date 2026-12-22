@@ -1,0 +1,18 @@
+name: First robot
+on: push
+
+jobs:
+  look-around:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "Hello, I am $(hostname)"
+
+      - name: First look
+        run: ls -a
+
+      - name: Checkout
+        uses: actions/checkout@v7
+      
+      - name: Second look
+        run: ls -a
