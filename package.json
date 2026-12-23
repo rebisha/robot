@@ -1,0 +1,7 @@
+{
+  "name": "robot",
+  "private": true,
+  "scripts": {
+    "build": "echo Building my app"
+  }
+}
