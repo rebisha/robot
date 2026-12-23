@@ -11,5 +11,8 @@ jobs:
       - name: First look
         run: ls -a
 
+      - name: Checkout
+        uses: actions/checkout@v7
+
       - name: Build
         run: npm run build
